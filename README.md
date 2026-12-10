@@ -11,12 +11,13 @@ Right now I'm a Senior Servicing Analyst at SunStrong Management. Before that I 
 
 ### What I'm doing now
 
-Four projects from my day job in servicing and collections — each one started with a question nobody could answer quickly:
+Five projects from my day job in servicing and collections — each one started with a question nobody could answer quickly:
 
 - **[Autopay Enrollment Trends](projects/autopay-enrollment-trend/case-study.md)** — Autopay status was a stale field with no history behind it, so I rebuilt account-level enrollment history out of free-text servicing notes and daily snapshots. Now enrollment trends are real numbers across ~300,000 accounts, and they feed securitization decisions and investor reporting.
 - **[First Payment Default Dashboard](projects/first-payment-default-dashboard/case-study.md)** — I track each onboarding batch from boarding through first payment: who's paying, who's not, autopay vs. not, and how long late payers take. About 7,000 accounts, refreshed daily.
 - **[Agent Performance Dashboard](projects/agent-performance-dashboard/case-study.md)** — We had call data but no simple way to see productivity by agent, queue, and call type without counting by hand. I built a dropdown-driven dashboard over 16,927 calls, so now it's a selection instead of a manual count.
 - **[Concord Billed vs. Collected by System](projects/concord-billed-vs-collected-by-system/case-study.md)** — Finance needed billed vs. collected by system for a month, and the account-level version double counted accounts parked in non-billing dispositions. I rewrote the query to return one row per system, using each account's disposition on the charge's due date.
+- **[Collections Team Daily Performance Dashboard](projects/collections-team-daily-performance-dashboard/case-study.md)** — Management had no daily read on agent calls, status usage, or occupancy, so I built a self-refreshing dashboard over Amazon Connect data in Snowflake. The weekly 1–2 hour manual pull is now zero; daily numbers are ready the moment the page opens.
 
 ### Before SunStrong
 
@@ -33,6 +34,7 @@ Work that shows the thinking, not just the résumé. Each project is a real prob
 | [First Payment Default Dashboard](projects/first-payment-default-dashboard/case-study.md) | Tracks each onboarding batch from boarding through first payment — payer rate, non-payers, autopay split, and average days to payment, by batch. ~7,000 accounts, runs daily; payer rate 23% → 32% as of Oct 31, 2026. | Excel / VBA · Salesforce |
 | [Agent Performance Dashboard](projects/agent-performance-dashboard/case-study.md) | Dropdown-driven view of call volume and handle time by agent, queue, and call type, plus a weekly view so totals tie out. | Excel / VBA · Snowflake SQL · Amazon Connect |
 | [Concord Billed vs. Collected by System](projects/concord-billed-vs-collected-by-system/case-study.md) | Rolls billed vs. collected up to one row per system for any month, excluding charges from accounts parked in non-billing dispositions. ~300k accounts a month. | Snowflake SQL |
+| [Collections Team Daily Performance Dashboard](projects/collections-team-daily-performance-dashboard/case-study.md) | Self-refreshing daily view of Collections agent call activity, status time, and occupancy (Active %), with prior-period comparisons and Excel extracts. Replaced a weekly 1–2 hour manual pull; 240 minutes saved a month. | Snowflake SQL · Amazon Connect data · Web dashboard |
 
 ## Structure
 
