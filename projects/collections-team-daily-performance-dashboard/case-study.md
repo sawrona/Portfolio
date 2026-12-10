@@ -47,6 +47,30 @@ Decisions it feeds:
 - Missed dialer calls, as a staffing signal.
 - A historical research tool for performance questions — flagging status misuse or low production during the month instead of after it.
 
+## The dashboard
+
+Agent names and customer numbers are blacked out in these screenshots.
+
+**Daily summary — KPI tiles with prior-period comparison**
+
+![Daily summary](images/Summary_Tab.png)
+
+**Calls per day by type, and active vs. non-active hours**
+
+![Charts](images/Two_Charts.png)
+
+**By agent table**
+
+![By agent](images/Agent_Table.png)
+
+**Status detail**
+
+![Status detail](images/Status_Tab.png)
+
+**Call detail**
+
+![Call detail](images/Call_Tab.png)
+
 ## Output — format
 
 Web dashboard (Daily summary, Status detail, Call detail) with Excel extracts. The summary also computes an Active % column per agent.
@@ -57,4 +81,4 @@ Web dashboard (Daily summary, Status detail, Call detail) with Excel extracts. T
 
 ## Notes on sharing
 
-Sharing: show code, table names only — no schemas. No screenshots or workbooks are published, since the live dashboard contains real agent and customer data.
+Sharing: show code, table names only — no schemas. Screenshots are published with agent names and customer numbers blacked out; the workbook extract is not published.
